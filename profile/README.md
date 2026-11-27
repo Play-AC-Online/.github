@@ -21,13 +21,14 @@ Mods change how a town looks, what villagers say, what shops sell, which days ar
 
 ## Example mods
 
-Each example is a whole mod in its own repository, laid out the way yours will be, and each puts two kinds of mod together. Fork one to start.
+Each example is a whole mod in its own repository, laid out the way yours will be, and each shows a few things a mod can do. Fork one to start.
 
 | Example | What it shows |
 |---|---|
 | [Springtime Town](https://github.com/Play-AC-Online/playac-example-springtime-town) | New textures and new villager lines, no code |
 | [After Hours](https://github.com/Play-AC-Online/playac-example-after-hours) | Nook's from 1 AM to 3 AM, selling only gyroids, a different few each night, and now and then a lantern with its own pictures |
 | [Harvest Post](https://github.com/Play-AC-Online/playac-example-harvest-post) | Calendar days and letters, and a script with commands and a timer |
+| [Button Tricks](https://github.com/Play-AC-Online/playac-example-button-tricks) | A script on the D-pad: a hat and shirt of its own, the weather, reactions, saving anywhere, and a cheer every fifth thing you do |
 
 ## Rules
 
